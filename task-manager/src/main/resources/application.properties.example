@@ -1,0 +1,12 @@
+spring.application.name=task-manager
+
+spring.datasource.url=jdbc:postgresql://your postgres URL
+spring.datasource.username=username
+spring.datasource.password=password
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+
+jwt.secret=secret key
+jwt.expiration=86400000
